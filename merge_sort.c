@@ -26,7 +26,7 @@ int main(void) {
         int *temp = malloc(n * sizeof(int)); /* array bantuan */
         if (data == NULL || temp == NULL) return 1;
 
-        srand(42); /* angka acak selalu sama */
+        srand(42); 
         for (int i = 0; i < n; i++) data[i] = rand() % 100000;
 
         clock_t mulai = clock();
